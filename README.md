@@ -70,9 +70,7 @@ For multiple assignments, invoke `parallel-code-review-loop` with a manifest con
 After participants finish their result and closure checks, `dispatcher_loop.py cleanup-closed --coordination-dir /workspace` deletes closed sessions and their artifacts to keep them out of future scans. Open sessions remain; cleanup is explicit and keeps no archive.
 
 For provider-neutral agent panels, use the Hive-backed variants. They call
-[`hive_registry`](https://github.com/metacircu1ar/hive_registry) and
-[`hive_workflow`](https://github.com/metacircu1ar/hive_workflow) directly and
-never create Codex subagents.
+`hive_registry` and `hive_workflow` directly and never create Codex subagents.
 `hive-review-loop` runs one registry implementor with one or more parallel
 registry reviewers; `hive-parallel-review-loop` runs that topology across
 multiple repositories from one YAML manifest.
