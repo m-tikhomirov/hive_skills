@@ -1,0 +1,4 @@
+interface:
+  display_name: "App UX Research"
+  short_description: "Compare app flows and turn user problems into UX tests"
+  default_prompt: "Use $app-ux-research to investigate where users struggle in competing apps and propose a simpler flow with measurable acceptance tests."

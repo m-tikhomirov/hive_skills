@@ -1,0 +1,4 @@
+interface:
+  display_name: "Let's Write an App"
+  short_description: "Find unmet demand and design, test and grow an app"
+  default_prompt: "Use $lets-write-an-app to find an underserved iOS niche, check competitor reviews and design an MVP with $app-ux-research."

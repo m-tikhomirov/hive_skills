@@ -81,6 +81,25 @@ multiple repositories from one YAML manifest.
 | --- | --- |
 | [`verified-commit-split`](skills/verified-commit-split/SKILL.md) | Split uncommitted work, one commit, or a contiguous commit range into logical commits while proving final tree identity against a protected backup. |
 
+### Product discovery skills
+
+Use [product discovery](skills/product-discovery/) to choose an app idea and design the first version. The resulting brief can feed the product delivery workflow below.
+
+| Skill | Purpose |
+| --- | --- |
+| [`lets-write-an-app`](skills/product-discovery/lets-write-an-app/SKILL.md) | Find underserved markets, validate complaints and design the MVP with `app-ux-research`. Carry those findings into iOS development, testing, pricing, App Store positioning and growth experiments. |
+| [`app-ux-research`](skills/product-discovery/app-ux-research/SKILL.md) | Compare real user journeys and turn recurring problems into measurable improvements, switching flows, acceptance tests and supportable product claims. |
+
+Install both folders side by side for `lets-write-an-app`. You can use `app-ux-research` on its own.
+
+The [iOS market workflow](skills/product-discovery/lets-write-an-app/references/ios-market.md) supports review exports and an optional public review collector. The [project skill template](skills/product-discovery/lets-write-an-app/templates/complaint-check.md) keeps the most important user problems visible during development. Use your existing build and testing tools.
+
+```text
+/lets-write-an-app Find an iPhone app I can build in a month for the UK market and design the MVP.
+/lets-write-an-app Validate an iOS scanner app using competitor reviews and turn the top complaints into acceptance tests.
+/app-ux-research Compare how photo editors introduce a paywall and recommend where ours belongs.
+```
+
 ### Product delivery skills
 
 [`skills/product-delivery-skills/`](skills/product-delivery-skills/) contains four self-contained, installable skills:
@@ -143,6 +162,7 @@ skills/parallel-code-review-loop/
 skills/hive-review-loop/
 skills/hive-parallel-review-loop/
 skills/verified-commit-split/
+skills/product-discovery/<skill-name>/
 skills/product-delivery-skills/<skill-name>/
 skills/audit/<skill-name>/
 skills/growth/<skill-name>/
@@ -162,6 +182,7 @@ skills/hive-review-loop/       Hive-backed implementation and reviewer-panel loo
 skills/hive-parallel-review-loop/  Bounded multi-repository Hive workflow launcher
 skills/verified-commit-split/    Content-preserving Git commit-splitting skill
 skills/audit/                    Focused audit skills
+skills/product-discovery/        App selection, UX research and MVP design
 skills/product-delivery-skills/  Self-contained product-delivery skills
 skills/growth/                   Profile-driven client-finding and marketing skills
 LICENSE                          MIT license
